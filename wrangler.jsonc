@@ -1,0 +1,8 @@
+{
+  "name": "s0-spill",
+  "main": "src/worker.mjs",
+  "compatibility_date": "2026-04-01",
+  "routes": [
+    { "pattern": "s0-spill.customer0.dev", "custom_domain": true }
+  ]
+}
